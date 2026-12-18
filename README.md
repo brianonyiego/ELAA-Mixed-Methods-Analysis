@@ -4,10 +4,12 @@ A Jupyter Notebook('.ipynb') that analyses the effect of **ELAA (English Languag
 Everything runs with the **Python standard library only**, All data is embedded in the notebook output. No files are read or written.
 
 ---
+
 #Table of Contents
--[Overview](#Overview)
+
+-[Overview](#overview)
 -[Research Design](#research-design)
--[What the Notebook Does](#What-the-notebook-does)
+-[What the Notebook Does](#what-the-notebook-does)
 -[Key Findings](#key-findings)
 -[Requirements](#requirements)
 -[Installation](#installation)
@@ -17,6 +19,7 @@ Everything runs with the **Python standard library only**, All data is embedded 
 -[Project Structure](#project-structure)
 -[Contributing](#contributing)
 -[License](#license)
+
 ---
 
 ## Overview
