@@ -1,8 +1,8 @@
-#ELAA Mixed-Methods Analysis
+# ELAA Mixed-Methods Analysis
 
-A Jupyter Notebook('.ipynb') that analyses the effect of **ELAA (English Language Activity-based Approach)** classroom activities on learner engagement and communicative behaviour in a Chinese senior high school, It combines a student Likert questionnaire (n=20), open-ended student comments, and a semi-structured teacher interview, then triangulates the three sources.
+A Jupyter Notebook (`.ipynb`) that analyses the effect of **ELAA (English Language Activity-based Approach)** classroom activities on learner engagement and communicative behaviour in a Chinese senior high school. It combines a student Likert questionnaire (n = 20), open-ended student comments, and a semi-structured teacher interview, then triangulates the three sources.
 
-Everything runs with the **Python standard library only**, All data is embedded in the notebook output. No files are read or written.
+Everything runs with the **Python standard library only**. All data is embedded in the notebook, and results print to the notebook output. No files are read or written.
 
 ---
 
@@ -26,11 +26,12 @@ Everything runs with the **Python standard library only**, All data is embedded 
 ## Overview
 
 The notebook supports the data analysis section (Section 3.7) of a small-scale mixed-methods study. It addresses three research strands:
+
 1. **Learner engagement** during ELAA-based activities
 2. **Communicative behaviour** (speaking, asking questions, responding to peers)
 3. **Perceptions and feasibility** of ELAA, from both students and the teacher
 
-Because the sample is small, the analysis is  **descriptive only**. No inferential tests are run.
+Because the sample is small, the analysis is **descriptive only**. No inferential tests are run.
 
 ---
 
@@ -51,6 +52,7 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | Engagement | Q6 to Q11 | "I enjoy taking part in English classroom activities." |
 | Communicative behaviour | Q12 to Q16 | "I ask questions in English during classroom activities." |
 | Perceptions of ELAA | Q17 to Q23 | "ELAA activities reduce my fear of speaking English in class." |
+
 ---
 
 ## What the Notebook Does
@@ -74,7 +76,7 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 
 ## Key Findings
 
-**Composite construct scores(mean across 20 students, 1 to 5 scale)**
+**Composite construct scores (mean across 20 students, 1 to 5 scale)**
 
 | Construct | Mean | SD |
 |-----------|------|----|
@@ -82,7 +84,7 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | Communicative behaviour | 3.76 | 0.60 |
 | Perceptions of ELAA | 4.39 | 0.58 |
 
-***Highest and lowest rated items**
+**Highest and lowest rated items**
 
 | | Item | Mean |
 |---|------|------|
@@ -105,10 +107,10 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 
 **Takeaways**
 
--Students rate ELAA most positively on perceptions (4.39), then engagement (3.99), then self-reported communicative behaviour (3.76).
--Confidence and willingness to keep communicating are the weakest areas.
--Group discussion and role-play are the most frequently mentioned activities in open-ended comments, followed by reduces pressure and enjoyment.
--The teacher reported more active participation, more peer interaction, and contributions from quieter students. The teacher also reported challenges with exam pressure, classroom management, time, and novice-teacher experience.
+- Students rate ELAA most positively on perceptions (4.39), then engagement (3.99), then self-reported communicative behaviour (3.76).
+- Confidence and willingness to keep communicating are the weakest areas.
+- Group discussion and role-play are the most frequently mentioned activities in open-ended comments, followed by reduced pressure and enjoyment.
+- The teacher reported more active participation, more peer interaction, and contributions from quieter students. The teacher also reported challenges with exam pressure, classroom management, time, and novice-teacher experience.
 - The triangulation check finds convergence on engagement and communicative behaviour. It found no student who rated ELAA highly while scoring low on communicative behaviour.
 
 ---
@@ -117,25 +119,26 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 
 - Python 3.8+
 - Jupyter Notebook or JupyterLab
-- No third-party libraries. The notebook used only 're', 'statistics', 'collections', and 'textwrap'.
+- No third-party libraries. The notebook uses only `re`, `statistics`, `collections`, and `textwrap`.
 
 ---
 
-# Installation
+## Installation
 
-'''bash
-#1. Clone the repository
+```bash
+# 1. Clone the repository
 git clone https://github.com/brianonyiego/ELAA-Mixed-Methods-Analysis.git
 cd ELAA-Mixed-Methods-Analysis
 
-#2. Create a virtual environment(Optional)
+# 2. (Optional) Create a virtual environment
 python -m venv venv
-source venv/bin/activate  #in Mac or Linux
-Venv\Scripts\activate     # This is for windows
+source venv/bin/activate      # macOS/Linux
+venv\Scripts\activate         # Windows
 
-#3. Install Jupyter
+# 3. Install Jupyter
 pip install jupyter
-'''
+```
+
 ---
 
 ## Usage
@@ -169,7 +172,7 @@ python ELAA.py
 
 ---
 
-# Known Issues and Notes
+## Known Issues and Notes
 
 - **Interview answer count:** The output heading says "21 interview answers", but the interview data contains 24 question-answer pairs (3 + 4 + 4 + 4 + 4 + 5). Update the label or compute the count dynamically.
 - **Keyword hits are not unique mentions:** `code_text` counts how many keywords from a theme appear in a text, not how many times a theme occurs. One answer can add several hits to the same theme, so the counts show relative emphasis rather than frequency of distinct statements.
@@ -201,13 +204,14 @@ python ELAA.py
 
 Contributions are welcome:
 
-1. Fork the repository.
-2. Create a feature branch ('git checkout -b feature/ the-feature').
-3. Commit the changes ('git commit -m "Add feature"').
-4. Push to the branch ('git push origin feature/ the feature').
-5. Open a pull request.
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/your-feature`)
+3. Commit your changes (`git commit -m "Add your feature"`)
+4. Push to the branch (`git push origin feature/your-feature`)
+5. Open a Pull Request
+
 ---
 
-##License
+## License
 
-This project is license under the MIT licese.
+This project is licensed under the MIT License. See the `LICENSE` file for details.
