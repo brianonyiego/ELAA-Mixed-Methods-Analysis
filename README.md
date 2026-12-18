@@ -1,28 +1,30 @@
 #ELAA Mixed-Methods Analysis
+
 A Jupyter Notebook('.ipynb') that analyses the effect of **ELAA (English Language Activity-based Approach)** classroom activities on learner engagement and communicative behaviour in a Chinese senior high school, It combines a student Likert questionnaire (n=20), open-ended student comments, and a semi-structured teacher interview, then triangulates the three sources.
 
 Everything runs with the **Python standard library only**, All data is embedded in the notebook output. No files are read or written.
 
 ---
 
-#Table of Contents
+## Table of Contents
 
--[Overview](#overview)
--[Research Design](#research-design)
--[What the Notebook Does](#what-the-notebook-does)
--[Key Findings](#key-findings)
--[Requirements](#requirements)
--[Installation](#installation)
--[Usage](#usage)
--[Customising the Analysis](#customising-the-analysis)
--[Known Issues and Notes](#known-issues-and-notes)
--[Project Structure](#project-structure)
--[Contributing](#contributing)
--[License](#license)
+- [Overview](#overview)
+- [Research Design](#research-design)
+- [What the Notebook Does](#what-the-notebook-does)
+- [Key Findings](#key-findings)
+- [Requirements](#requirements)
+- [Installation](#installation)
+- [Usage](#usage)
+- [Customising the Analysis](#customising-the-analysis)
+- [Known Issues and Notes](#known-issues-and-notes)
+- [Project Structure](#project-structure)
+- [Contributing](#contributing)
+- [License](#license)
 
 ---
 
 ## Overview
+
 The notebook supports the data analysis section (Section 3.7) of a small-scale mixed-methods study. It addresses three research strands:
 1. **Learner engagement** during ELAA-based activities
 2. **Communicative behaviour** (speaking, asking questions, responding to peers)
@@ -31,7 +33,9 @@ The notebook supports the data analysis section (Section 3.7) of a small-scale m
 Because the sample is small, the analysis is  **descriptive only**. No inferential tests are run.
 
 ---
+
 ## Research Design
+
 | Component | Details |
 |-----------|---------|
 | Setting | Kou'an High School, Jiangsu Province, China (Grade 10) |
@@ -41,13 +45,16 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | Coding approach | Deductive (from research questions) plus inductive (from the data) |
 
 **Likert items grouped into constructs**
+
 | Construct | Items | Example |
 |-----------|-------|---------|
 | Engagement | Q6 to Q11 | "I enjoy taking part in English classroom activities." |
 | Communicative behaviour | Q12 to Q16 | "I ask questions in English during classroom activities." |
 | Perceptions of ELAA | Q17 to Q23 | "ELAA activities reduce my fear of speaking English in class." |
 ---
+
 ## What the Notebook Does
+
 | # | Step | Output |
 |---|------|--------|
 | 1 | Encode Likert responses as numbers | Mean, SD, agree %, disagree %, and frequency per item |
@@ -58,13 +65,17 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | 6 | Triangulation | Convergence check, contradiction check, and feasibility caveats |
 
 **Themes coded**
--*Deductive:* ENgagement, Communicative behaviour, Feasibility/ implementation.
--*Inductive(teacher):* Confidence/anxiety, Exam pressure, Peer support/ collaboration, Classroom management, Teacher scaffolding/ novice-teacher confidence.
--*Inductive(students):* Enjoyment/ fun, Reduced pressure/ anxiety, Real-life/ practical use, Group discussion/ role-play preference, Speaking confidence/ Willingness, Off-topic/ minimal response.
+
+- *Deductive:* Engagement, Communicative behaviour, Feasibility / implementation
+- *Inductive (teacher):* Confidence / anxiety, Exam pressure, Peer support / collaboration, Classroom management, Teacher scaffolding / novice-teacher confidence
+- *Inductive (students):* Enjoyment / fun, Reduced pressure / anxiety, Real-life / practical use, Group discussion / role-play preference, Speaking confidence / willingness, Off-topic / minimal response
+
 ---
 
 ## Key Findings
+
 **Composite construct scores(mean across 20 students, 1 to 5 scale)**
+
 | Construct | Mean | SD |
 |-----------|------|----|
 | Engagement | 3.99 | 0.66 |
@@ -72,6 +83,7 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | Perceptions of ELAA | 4.39 | 0.58 |
 
 ***Highest and lowest rated items**
+
 | | Item | Mean |
 |---|------|------|
 | Highest | Q19: ELAA helps me use English in real situations | 4.55 |
@@ -82,6 +94,7 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | Lowest | Q16: I keep communicating even when I do not know some words | 3.55 |
 
 **Group comparison (descriptive only)**
+
 | Group | n | Mean overall Likert score |
 |-------|---|---------------------------|
 | Female | 11 | 4.09 |
@@ -91,6 +104,7 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 | Low | 4 | 3.93 |
 
 **Takeaways**
+
 -Students rate ELAA most positively on perceptions (4.39), then engagement (3.99), then self-reported communicative behaviour (3.76).
 -Confidence and willingness to keep communicating are the weakest areas.
 -Group discussion and role-play are the most frequently mentioned activities in open-ended comments, followed by reduces pressure and enjoyment.
@@ -98,13 +112,17 @@ Because the sample is small, the analysis is  **descriptive only**. No inferenti
 - The triangulation check finds convergence on engagement and communicative behaviour. It found no student who rated ELAA highly while scoring low on communicative behaviour.
 
 ---
+
 ## Requirements
+
 - Python 3.8+
 - Jupyter Notebook or JupyterLab
 - No third-party libraries. The notebook used only 're', 'statistics', 'collections', and 'textwrap'.
+
 ---
 
 # Installation
+
 '''bash
 #1. Clone the repository
 git clone https://github.com/brianonyiego/ELAA-Mixed-Methods-Analysis.git
@@ -119,7 +137,9 @@ Venv\Scripts\activate     # This is for windows
 pip install jupyter
 '''
 ---
+
 ## Usage
+
 1. Launch Jupyter:
    ```bash
    jupyter notebook
@@ -137,6 +157,7 @@ python ELAA.py
 ---
 
 ## Customising the Analysis
+
 | To change... | Edit... |
 |--------------|---------|
 | Student data | The `STUDENTS` list (one dictionary per respondent) |
@@ -177,6 +198,7 @@ python ELAA.py
 ---
 
 ## Contributing
+
 Contributions are welcome:
 
 1. Fork the repository.
@@ -187,4 +209,5 @@ Contributions are welcome:
 ---
 
 ##License
+
 This project is license under the MIT licese.
